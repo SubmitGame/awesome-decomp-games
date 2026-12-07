@@ -851,5 +851,13 @@
   "needs_assets": "byo",
   "ai_flag": true,
   "description": "Partial Super Mario 64 port in vanilla Scratch blocks, with gameplay systems translated from the community SM64 source with AI help. Beta 0.1.0 has the intro, castle grounds, part of the castle and Bob-omb Battlefield (4 stars). Python scripts build a playable .sb3 from your own US ROM; run it in TurboWarp. There's no hosted build."
+ },
+ {
+  "title": "Silent Hill (Silent Hill Rust Remaster)",
+  "url": "https://github.com/majbal87/silent-hill-rust-remaster",
+  "platform": "PS1",
+  "type": "port",
+  "needs_assets": "byo",
+  "description": "Native macOS port of Silent Hill (PS1) for Apple silicon, written in Rust on the community silent-hill-decomp with a new engine; not an emulator. Native resolution up to 4K, HDR, high refresh rates and PS5 controller support. Needs your own copy of the US release (SLUS-00707, v1.1); no game data included."
  }
 ]
