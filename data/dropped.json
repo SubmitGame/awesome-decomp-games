@@ -30,6 +30,18 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "1080° Snowboarding",
+  "url": "https://github.com/n64hub/1080-Snowboarding-recomp-web",
+  "status": 200,
+  "reason": "recomp.fyi-only, <10 stars or fork"
+ },
+ {
+  "title": "18 Wheeler: American Pro Trucker (18Wheeler--QilinRecomp)",
+  "url": "https://github.com/Qilin1066/18Wheeler--QilinRecomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "2004scape",
   "url": "https://2004scape.org",
   "status": 200,
@@ -156,12 +168,6 @@
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "Advance Wars: Dual Strike",
-  "url": "https://github.com/Sinon-Hecate-II/AOSDS",
-  "status": 200,
-  "reason": "recomp.fyi-only, <10 stars or fork"
- },
- {
   "title": "Advanced Daisenryaku: Deutsch Dengeki Sakusen",
   "url": "https://github.com/hexporter/advanced-daisenryaku",
   "status": 200,
@@ -184,12 +190,6 @@
   "url": "https://github.com/lordbasilaiassistant-sudo/aeon",
   "status": 404,
   "reason": "dead link"
- },
- {
-  "title": "Aero Fighters Assault",
-  "url": "https://github.com/RetroReversing/aero-fighters-assault-decomp",
-  "status": 200,
-  "reason": "recomp.fyi-only, <10 stars or fork"
  },
  {
   "title": "After Burner II (AfterBurner2-Recomp)",
@@ -270,12 +270,6 @@
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "Alien Arcade",
-  "url": "https://github.com/VKRadeon/AlienArcade",
-  "status": 200,
-  "reason": "recomp.fyi-only, <10 stars or fork"
- },
- {
   "title": "Alien Crush Returns (Alien Crush Returns Recomp)",
   "url": "https://github.com/darkuni/alien-crush-returns-recomp",
   "status": 200,
@@ -288,14 +282,38 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Alien Odyssey (Alien Odyssey - PC Native)",
+  "url": "https://github.com/kingzmanh/alien-odyssey-pc",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Alien Shooter 2: Reloaded (Alien Shooter 2: Reloaded (PortMaster))",
   "url": "https://github.com/badcats72/alienshooter2-portmaster",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Alien Trilogy (Alien Trilogy - PC Native)",
+  "url": "https://github.com/kingzmanh/alien-trilogy-pc",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Alien Trilogy (Alien Trilogy: Remastered)",
+  "url": "https://github.com/Atlantean98/Alien-Trilogy-Remastered",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Alien vs Predator (Alien vs Predator (Atari Jaguar) — Native PC Port)",
   "url": "https://github.com/Joshua-1248/Alien-V.S.-Predator-Atari-Jaguar-PC-Port",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Alien vs. Predator (Alien vs. Predator (Capcom arcade))",
+  "url": "https://github.com/kingzmanh/alien-vs-predator-capcom-arcade",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -414,12 +432,6 @@
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "Amped 2 (RE-Amped2)",
-  "url": "https://github.com/Nico-D-eu/RE-Amped2",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
   "title": "Anarchy Reigns (Anarchy Reigns Supreme)",
   "url": "https://github.com/VirtuaQuest/Anarchy-Reigns-Supreme",
   "status": 200,
@@ -438,10 +450,22 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Animal Crossing (animal-crossing-vr)",
+  "url": "https://github.com/LiquidAzir/animal-crossing-vr",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Animal Crossing (slider)",
   "url": "https://github.com/turtlekiosk/slider",
   "status": 200,
   "reason": "unbaked-only, <10 stars, fork or not on GitHub"
+ },
+ {
+  "title": "Animaniacs: The Great Edgar Hunt",
+  "url": "https://github.com/419FFF/TGEH",
+  "status": 200,
+  "reason": "recomp.fyi-only, <10 stars or fork"
  },
  {
   "title": "AO Libre Client",
@@ -492,14 +516,14 @@
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "Armored Core V (DEArmoredcoreV)",
-  "url": "https://github.com/GrayRats/ArmoredcoreV-Port",
+  "title": "Armored Core 4",
+  "url": "https://github.com/gw2/armored-core-4-recomp",
   "status": 200,
-  "reason": "quiver-only, <100 stars"
+  "reason": "recomp.fyi-only, <10 stars or fork"
  },
  {
-  "title": "Armored Core V (OveredV)",
-  "url": "https://github.com/shameless-vibecoder/OveredV",
+  "title": "Armored Core V (DEArmoredcoreV)",
+  "url": "https://github.com/GrayRats/ArmoredcoreV-Port",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -518,6 +542,12 @@
  {
   "title": "Armour-Geddon (Armour-Geddon 64bit)",
   "url": "https://github.com/Buyukcaglar/armour-geddon",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "ARMS (ARMS VR)",
+  "url": "https://github.com/ShawnGengar/arms-vr",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -732,12 +762,6 @@
   "reason": "awesome-game-remakes-only, <20 stars"
  },
  {
-  "title": "Barbie Horse Adventures: Wild Horse Rescue (BarbieWildHorseRescue--QilinRecomp)",
-  "url": "https://github.com/Qilin1066/BarbieWildHorseRescue--QilinRecomp",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
   "title": "Barkley 2 (Barkley2 Godot)",
   "url": "https://github.com/sanlor/Barkley2_Godot",
   "status": 200,
@@ -846,12 +870,6 @@
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "Bejeweled Blitz Live (Re-Jeweled)",
-  "url": "https://github.com/thefixinhixon/Re-Jeweled",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
   "title": "Bejeweled Classic (BejeweledLivePlusDecomp-MonoGame)",
   "url": "https://github.com/bognarit80/BejeweledLivePlusDecomp-MonoGame",
   "status": 200,
@@ -862,6 +880,12 @@
   "url": "https://github.com/nour9264/Cosmic-Recomp-work",
   "status": 200,
   "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Ben 10: Protector of Earth",
+  "url": "https://github.com/zanettevini/ProtectorOfEarth-Recomp",
+  "status": 200,
+  "reason": "recomp.fyi-only, <10 stars or fork"
  },
  {
   "title": "Ben 10: Protector of Earth (Ben 10: Protector of Earth — PlayStation 2 Native PC Recomp)",
@@ -916,6 +940,12 @@
   "url": "https://github.com/nvd123-YT/BitTripComp",
   "status": 200,
   "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Black",
+  "url": "https://github.com/falk/black-nx",
+  "status": 200,
+  "reason": "recomp.fyi-only, <10 stars or fork"
  },
  {
   "title": "BLACK",
@@ -1032,12 +1062,6 @@
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "Bloody Roar II",
-  "url": "https://github.com/quangdang46/BloodyRoar2Recomp",
-  "status": 404,
-  "reason": "dead link"
- },
- {
   "title": "Blue Nebula",
   "url": "https://github.com/blue-nebula/base",
   "status": 200,
@@ -1086,6 +1110,18 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Borderlands 2 VR (Borderlands 2 VR Standalone)",
+  "url": "https://github.com/Charliebear31/borderlands2-vr-standalone",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Box Ranger (Box Ranger — native port)",
+  "url": "https://github.com/second-save/box-ranger-recomp-translation",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Breakdown (Breakdown-XBERecomp)",
   "url": "https://github.com/vini1264/Breakdown-XBERecomp",
   "status": 200,
@@ -1100,12 +1136,6 @@
  {
   "title": "Breath of Fire III",
   "url": "https://github.com/raulcorreia7/bof3-decomp",
-  "status": 200,
-  "reason": "recomp.fyi-only, <10 stars or fork"
- },
- {
-  "title": "Breath of Fire III",
-  "url": "https://github.com/raulcorreia7/bof3",
   "status": 200,
   "reason": "recomp.fyi-only, <10 stars or fork"
  },
@@ -1134,10 +1164,16 @@
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "Bud Tucker in Double Trouble",
-  "url": "https://github.com/Linkatplug/DoubleTroubleRecomp",
+  "title": "Brigandine: Grand Edition",
+  "url": "https://github.com/Tranminator/BrigandineGE-PC",
   "status": 200,
   "reason": "recomp.fyi-only, <10 stars or fork"
+ },
+ {
+  "title": "Bubsy 3D: Furbitten Planet (Bubsy 3D Recomp)",
+  "url": "https://github.com/Blake20039/Bubsy3DRecomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
  },
  {
   "title": "Buffy the Vampire Slayer (btvs-recomp)",
@@ -1156,12 +1192,6 @@
   "url": "https://github.com/sergen213/bugs-bunny-time-linux",
   "status": 200,
   "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Bundesliga Manager Professional",
-  "url": "https://github.com/milchgeldkassierer/bundesliga-manager-rs",
-  "status": 200,
-  "reason": "recomp.fyi-only, <10 stars or fork"
  },
  {
   "title": "Burger Time (Burger Time (Arcade Landscape Recomp))",
@@ -1266,6 +1296,12 @@
   "reason": "dead link"
  },
  {
+  "title": "Carnage Heart EXA (Carnage Heart EXA: PC Port)",
+  "url": "https://github.com/ComfyShorts/Carnage-Heart-EXA-Decomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "CarnEvil (CarnEvil (sp00nznet))",
   "url": "https://github.com/sp00nznet/carnevil",
   "status": 200,
@@ -1274,12 +1310,6 @@
  {
   "title": "Cars 3: Driven to Win (PistonPort)",
   "url": "https://github.com/afkarxyz/PistonPort",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Cars: Race-O-Rama (RamaPort)",
-  "url": "https://github.com/afkarxyz/RamaPort",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -1356,6 +1386,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Catherine: Full Body (catherine-full-body-pc)",
+  "url": "https://github.com/saulob/catherine-full-body-pc",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "CatLauncher",
   "url": "https://github.com/abhi-kr-2100/CatLauncher",
   "status": 200,
@@ -1366,6 +1402,12 @@
   "url": "https://github.com/syleront/catz5-mac",
   "status": 200,
   "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Cave Noire",
+  "url": "https://github.com/soulflyman/cave-noire-decomp",
+  "status": 200,
+  "reason": "recomp.fyi-only, <10 stars or fork"
  },
  {
   "title": "Celeste 64: Fragments of the Mountain (Fuji)",
@@ -1458,10 +1500,10 @@
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "Chrono Cross",
-  "url": "https://github.com/TheSaltsmith69/chronocross_decomp",
+  "title": "Chronicles of the Sword (Chronicles Of The Sword Recompilation)",
+  "url": "https://github.com/Blake20039/ChroniclesOfTheSwordRecompilation",
   "status": 200,
-  "reason": "recomp.fyi-only, <10 stars or fork"
+  "reason": "quiver-only, <100 stars"
  },
  {
   "title": "Chrono Cross (OpenCross)",
@@ -1470,8 +1512,8 @@
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "ChuChu Rocket! (ChuChu Rocket! Re-Nyastered)",
-  "url": "https://github.com/TideGear/ChuChu-Rocket-Re-Nyastered",
+  "title": "Citadel (Citadel — Java / jMonkeyEngine port)",
+  "url": "https://github.com/guillaumemonet/citadel-java",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -1608,6 +1650,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Condemned 2: Bloodshot",
+  "url": "https://github.com/TefMeister/condemned-2-vr",
+  "status": 200,
+  "reason": "recomp.fyi-only, <10 stars or fork"
+ },
+ {
   "title": "Conker's Bad Fur Day (Conker's Bad Fur Day: Recompiled)",
   "url": "https://github.com/codepdbh/CBFD-Recompiled-Android-Evolved",
   "status": 200,
@@ -1734,6 +1782,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Crash Nitro Kart",
+  "url": "https://github.com/YacaloX-Studios/cnk-decomp",
+  "status": 200,
+  "reason": "recomp.fyi-only, <10 stars or fork"
+ },
+ {
   "title": "Crash Nitro Kart (Crash Nitro Komp)",
   "url": "https://github.com/onedeck-launcher/crash-nitro-komp",
   "status": 200,
@@ -1770,6 +1824,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Crash Team Racing Nitro-Fueled (Crash Team Racing Nitro-Fueled - macOS)",
+  "url": "https://github.com/redtreerat/Crash-Team-Racing-Nitro-Fueled-MacOS",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Crash Twinsanity (Crash Twinsanity Mac)",
   "url": "https://github.com/HAB3X/Crash-Twinsanity-Mac",
   "status": 200,
@@ -1794,6 +1854,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Creatures (Creatures - unofficial PC port)",
+  "url": "https://github.com/andusro5-sketch/creatures-recomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Creatures 2",
   "url": "https://github.com/xylolfrei/CREATURES-II-DECOMPILATION-PROJECT",
   "status": 404,
@@ -1812,8 +1878,20 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Crystalis (Crystalis Recompilation)",
+  "url": "https://github.com/saftle/Crystalis-Recomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "crystallized nexus",
   "url": "https://github.com/DoGyAUT/crystallized-nexus",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Curse of Enchantia (Curse of Enchantia - PC native)",
+  "url": "https://github.com/kingzmanh/curse-of-enchantia-pc-native",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -1902,6 +1980,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Dark Tales: From the Lost Soul (Dark Tales: From the Lost Soul Recompilation)",
+  "url": "https://github.com/unbalanced69/DarkTalesRecompilation",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Darkest Fear (Darkest Fear libgdx)",
   "url": "https://github.com/nitanmarcel/darkest-fear-libgdx",
   "status": 200,
@@ -1938,8 +2022,26 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Dave Mirra Freestyle BMX (dmrecomp)",
+  "url": "https://github.com/ADHD-TISM/Dave-Mirra-Recomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Dave Mirra Freestyle BMX 2 (Dave Mirra 2 Recomp)",
+  "url": "https://github.com/ADHD-TISM/Dave-Mirra-2-Recomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Dave Mirra Freestyle BMX 2 (Famous Biker 2)",
   "url": "https://github.com/AsukaNeo/famous-biker-2",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Daytona USA (Daytona Reborn)",
+  "url": "https://github.com/yodo113/Daytona-Reborn-Beta",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -1960,12 +2062,6 @@
   "url": "https://github.com/FoxNet-DDNet/Entity-Client-DDNet",
   "status": 200,
   "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Dead Ball Zone",
-  "url": "https://github.com/Gowzers/DeadBallZoneRecomp",
-  "status": 200,
-  "reason": "recomp.fyi-only, <10 stars or fork"
  },
  {
   "title": "Dead Cells (Dead Cells PS5 Native)",
@@ -2328,12 +2424,6 @@
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "Dirge of Cerberus: Final Fantasy VII",
-  "url": "https://github.com/steviebunn08-sudo/doc-recomp",
-  "status": 200,
-  "reason": "recomp.fyi-only, <10 stars or fork"
- },
- {
   "title": "DiRT 3 Complete Edition (DiRT 3 Launcher for Apple Silicon)",
   "url": "https://github.com/PipeKnight/dirt3-apple-silicon-launcher",
   "status": 200,
@@ -2342,12 +2432,6 @@
  {
   "title": "DiRT Rally launcher (rea-dirt-rally)",
   "url": "https://github.com/akitaonrails/rea-dirt-rally",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Discord Times (Razdor)",
-  "url": "https://github.com/indicozy/razdor",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -2418,6 +2502,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Donkey Kong Country (Donkey Kong Country — PC native)",
+  "url": "https://github.com/kingzmanh/donkey-kong-country-pc-native",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Donkey Kong Country 2 (Donkey Kong Country 2 Recomp)",
   "url": "https://github.com/mpolizel/DK2SNSRecomp",
   "status": 200,
@@ -2442,8 +2532,8 @@
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "Donkey Kong Country Returns HD (Country-Box)",
-  "url": "https://github.com/zWalt01/Country-Box",
+  "title": "Donkey Kong Country 3: Dixie Kong's Double Trouble! (Donkey Kong Country 3: Dixie Kong's Double Trouble! — PC native)",
+  "url": "https://github.com/kingzmanh/donkey-kong-country-3-pc-native",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -2500,6 +2590,12 @@
   "url": "https://github.com/BodbDearg/phoenix_doom",
   "status": 200,
   "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Doom 3",
+  "url": "https://github.com/kodi-game/game.libretro.boom3",
+  "status": 200,
+  "reason": "recomp.fyi-only, <10 stars or fork"
  },
  {
   "title": "Doom 3 (D3Wasm)",
@@ -2580,6 +2676,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Dragon Ball Z: Battle of Z",
+  "url": "https://github.com/SayaModding/battle-of-z-pc",
+  "status": 200,
+  "reason": "recomp.fyi-only, <10 stars or fork"
+ },
+ {
   "title": "Dragon Ball Z: Budokai Tenkaichi 2 (BT2-Recomp)",
   "url": "https://github.com/RexxColder/BT2-Recomp",
   "status": 200,
@@ -2594,12 +2696,6 @@
  {
   "title": "Dragon Ball: Raging Blast 2 (DragonBlast)",
   "url": "https://github.com/dfdx047/DragonBlast",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Dragon Ball: Raging Blast 2 (RB2-Android)",
-  "url": "https://github.com/moddedrounds/RB2-Android",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -2898,6 +2994,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Escape Velocity Nova (NOVA Swift)",
+  "url": "https://github.com/SirStig/NovaSwift",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "ESP Ra.De. (ESPRaDe Recomp)",
   "url": "https://github.com/CapsLock4284/ESPRaDe-Recomp",
   "status": 200,
@@ -3056,6 +3158,12 @@
  {
   "title": "FaFa Runner",
   "url": "https://github.com/fafarunner/fafarunner",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Fallout Tactics: Brotherhood of Steel (Fallout Tactics CE)",
+  "url": "https://github.com/rerunreactor/fallout-tactics-ce",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -3828,6 +3936,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Grabbed by the Ghoulies (Grabbed by the Ghoulies - PC Native)",
+  "url": "https://github.com/kingzmanh/grabbed-by-the-ghoulies-pc",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Gradius (Nemesio)",
   "url": "https://github.com/truizsanchez/nemesio",
   "status": 200,
@@ -3898,12 +4012,6 @@
   "url": "https://github.com/Cai1Hsu/re3",
   "status": 200,
   "reason": "unbaked-only, <10 stars, fork or not on GitHub"
- },
- {
-  "title": "Grand Theft Auto III (re3-android-port-evolved)",
-  "url": "https://github.com/codepdbh/re3-android-port-evolved",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
  },
  {
   "title": "Grand Theft Auto IV (LibertyRecomp)",
@@ -3980,12 +4088,6 @@
  {
   "title": "GT Racing: Motor Academy (GTRacingMotorAcademy-PC-Port)",
   "url": "https://github.com/Adriansyah101/GTRacingMotorAcademy-PC-Port",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "GTI Club+ Rally Côte d'Azur (Racingclub)",
-  "url": "https://github.com/kensaiken/Racingclub",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -4260,6 +4362,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Heretic II (Heretic II Remastered)",
+  "url": "https://github.com/spacefarergames/Heretic2Remastered",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Heretic II (Heretic2R-UNIX)",
   "url": "https://github.com/m0rb/Heretic2R-UNIX",
   "status": 200,
@@ -4380,6 +4488,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Hooters Road Trip (Hooters Road Trip Recompiled)",
+  "url": "https://github.com/Blake20039/HootersRoadTripRecom",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Horké léto Remastered",
   "url": "https://github.com/007hacky007/horke-leto-remastered",
   "status": 200,
@@ -4464,6 +4578,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "ICO (ico-pc)",
+  "url": "https://github.com/hookmanuk/ico-pc",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Igor: Objetivo Uikokahonia",
   "url": "https://github.com/cyxx/igor",
   "status": 200,
@@ -4496,6 +4616,12 @@
  {
   "title": "IMSA presents World Championship Racing & shooter2d (imsa-wcr-m2-recomp)",
   "url": "https://github.com/rsantos722/imsa-wcr-m2-recomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Inazuma Eleven 2: Firestorm / Blizzard (Inazuma Eleven Recomp)",
+  "url": "https://github.com/NassCT/ie-recomp",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -4684,6 +4810,12 @@
   "url": "https://github.com/danvratil/jhgpc98decomp",
   "status": 404,
   "reason": "dead link"
+ },
+ {
+  "title": "JoJo's Bizarre Adventure: Eyes of Heaven (JoJo-EoH-pc-port)",
+  "url": "https://github.com/Huboui/JoJo-EoH-pc-port",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
  },
  {
   "title": "Juiced 2: Hot Import Nights (Juiced 2: Hot Import Nights Recompiled)",
@@ -4898,6 +5030,12 @@
  {
   "title": "Knuckles' Chaotix (Chaotix Recompiled)",
   "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Kowloon's Gate - Kowloon Fuusuiden (Kowloon's Gate Recompiled)",
+  "url": "https://github.com/unbalanced69/KowloonsGateRecomp",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -5412,12 +5550,6 @@
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "Master of Darkness (Re-Master-ed of Darkness)",
-  "url": "https://github.com/Juanmote/master-of-darkness-recomp",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
   "title": "Matrix: Gridrunner 2 (Matrix: Gridrunner 2 (1983))",
   "url": "https://github.com/mwenge/matrix",
   "status": 200,
@@ -5432,8 +5564,8 @@
  {
   "title": "Maze-Runner-FPS",
   "url": "https://github.com/IbsYoussef/Maze-Runner-FPS",
-  "status": 200,
-  "reason": "awesome-game-remakes-only, <20 stars"
+  "status": 404,
+  "reason": "dead link"
  },
  {
   "title": "Mean Bean (Mean Bean Recomp)",
@@ -5550,8 +5682,20 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Mega Man 7 (MM7Recomp)",
+  "url": "https://github.com/desmou/MM7Recomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Mega Man Legends (Flutter Deck)",
   "url": "https://github.com/raiinman/Flutter-Deck",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Mega Man Legends 2 (Mother Lode)",
+  "url": "https://github.com/Vedsuvius/mother-lode",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -5814,6 +5958,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Midtown Madness 3 (mm3recomp)",
+  "url": "https://github.com/xbox-games-recomp/mm3recomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Might and Magic IX (Might-and-Magic-IX-MacOS)",
   "url": "https://github.com/opimuusikat/Might-and-Magic-IX-MacOS",
   "status": 200,
@@ -5982,14 +6132,38 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Mortal Kombat (Mortal Kombat (Super NES) — PC native)",
+  "url": "https://github.com/kingzmanh/mortal-kombat-snes-pc-native",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Mortal Kombat (Mortal Kombat Recomp)",
   "url": "https://github.com/PocketLucho/MORTALKOMBAT-RECOMP",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Mortal Kombat 3 (Mortal Kombat 3 (Super NES) — PC native)",
+  "url": "https://github.com/kingzmanh/mortal-kombat-3-snes-pc-native",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Mortal Kombat II (Mortal Kombat II (Super NES) — PC native)",
+  "url": "https://github.com/kingzmanh/mortal-kombat-2-snes-pc-native",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Mortal Kombat Komplete Edition (MK9 by Lauta)",
   "url": "https://github.com/machinebreak/mk9-lauta",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Mortal Kombat Trilogy (Mortal Kombat Trilogy (N64) — PC native)",
+  "url": "https://github.com/kingzmanh/mortal-kombat-trilogy-n64-pc-native",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -6014,6 +6188,12 @@
  {
   "title": "MotoGP 09/10 (MotoGP 09/10 PC)",
   "url": "https://github.com/inflamesgo/motogp0910-recomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "MotoGP 4 (Moto_GP4_Recomp)",
+  "url": "https://github.com/TheBozos/Moto_GP4_Recomp",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -6476,6 +6656,12 @@
  {
   "title": "Ogre Battle 64: Person of Lordly Caliber (Ogre Battle 64: Person of Lordly Caliber — Windows recomp)",
   "url": "https://github.com/frankjniu/ogre-battle-64-recomp-windows",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Oink! (Oink-2600-Recomp)",
+  "url": "https://github.com/nvd123-YT/Oink-2600-Recomp",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -6966,6 +7152,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Pitfall! (Pitfall! (Native Recompilation))",
+  "url": "https://github.com/nvd123-YT/Pitfall2600Recomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "pizzalegacy",
   "url": "https://codeberg.org/cowomaly/pizzalegacy",
   "status": 200,
@@ -7184,8 +7376,8 @@
  {
   "title": "Populous: Reincarnated",
   "url": "https://www.popre.net",
-  "status": 0,
-  "reason": "dead link"
+  "status": 200,
+  "reason": "awesome-game-remakes-only, <20 stars"
  },
  {
   "title": "POSTAL 2 (Postal 2 Reimplemented)",
@@ -7208,12 +7400,6 @@
  {
   "title": "Prehistorik 2 (Prehistorik 2 64bit)",
   "url": "https://github.com/Buyukcaglar/PreH2",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Primal Rage (RageRecomp)",
-  "url": "https://github.com/thefixinhixon/RageRecomp",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -7272,6 +7458,18 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Project Gotham Racing 2 (pgr2recomp)",
+  "url": "https://github.com/xbox-games-recomp/pgr2recomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Project Gotham Racing 4 (pgr4recomp)",
+  "url": "https://github.com/xbox-games-recomp/pgr4recomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Project I.G.I.: I'm Going In (Project IGI Android Port)",
   "url": "https://github.com/rayishere0/Project-IGI-Android-Port",
   "status": 200,
@@ -7302,8 +7500,122 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "Psychic Detective (Psychic Detective Recomp)",
+  "url": "https://github.com/unbalanced69/PsychicDetectiveRecomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
   "title": "Pulseman (Pulseman - PC Recomp)",
   "url": "https://github.com/erikgaspar/pulseman-recomp",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up (decomp-it-up-Perfect-Collection)",
+  "url": "https://github.com/bmbelo87/decomp-it-up-Perfect-Collection",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up EXTRA (Open It UP EXTRA)",
+  "url": "https://github.com/astralexceed/open-it-up-extra",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up NX (New Xenesis) (NXReconstructed)",
+  "url": "https://github.com/bmbelo87/decomp-it-up-New-Xenesis",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up: Exceed (ExceedReconstructed)",
+  "url": "https://github.com/bmbelo87/decomp-it-up-the-exceed",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up: Exceed 2 (Exceed2Reconstructed)",
+  "url": "https://github.com/bmbelo87/decomp-it-up-the-exceed-2",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up: Perfect Collection (Open It UP: Perfect Collection Reimplementation)",
+  "url": "https://github.com/astralexceed/open-it-up-perfect-collection",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up: PREX 3 (PumpyReconstructed)",
+  "url": "https://github.com/bmbelo87/decomp-it-up-the-prexurrection-3",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up: Rebirth (Open It UP: Rebirth Reimplementation)",
+  "url": "https://github.com/astralexceed/open-it-up-rebirth",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up: The 2nd Dance Floor (Open It UP: 2nd Reimplementation)",
+  "url": "https://github.com/astralexceed/open-it-up-2nd",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up: The 3rd O.B.G. (Open It UP: 3rd Reimplementation)",
+  "url": "https://github.com/astralexceed/open-it-up-3rd",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up: The Collection (Open It UP: The Collection)",
+  "url": "https://github.com/astralexceed/open-it-up-the-collection",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up: The O.B.G. Season Evolution (Open It UP: The 3rd SE Reimplementation)",
+  "url": "https://github.com/astralexceed/open-it-up-3rd-se",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up: The Premiere (Open It UP: Premiere Brasil)",
+  "url": "https://github.com/astralexceed/open-it-up-premiere-brasil",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up: The Premiere 2 (Open It UP: The Premiere 2 Reimplementation)",
+  "url": "https://github.com/astralexceed/open-it-up-premiere2",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up: The Premiere 3 (Open It UP: The Premiere 3 Reimplementation)",
+  "url": "https://github.com/astralexceed/open-it-up-premiere3",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up: The PREX (Open It UP: The PREX Reimplementation)",
+  "url": "https://github.com/astralexceed/open-it-up-prex",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up: The PREX 2 (Open It UP: The PREX 2 Reimplementation)",
+  "url": "https://github.com/astralexceed/open-it-up-prex2",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Pump It Up: The PREX 3 (Open It UP: The PREX 3 Reimplementation)",
+  "url": "https://github.com/astralexceed/open-it-up-prex3",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -7392,14 +7704,14 @@
   "reason": "awesome-game-remakes-only, <20 stars"
  },
  {
-  "title": "Qwark's Awakening",
-  "url": "https://github.com/undecuple/qwarks-awakening",
+  "title": "Quarantine (Quarantine PC)",
+  "url": "https://github.com/kingzmanh/quarantine-pc",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "ra+",
-  "url": "https://github.com/MlemandPurrs/raplusmod",
+  "title": "Qwark's Awakening",
+  "url": "https://github.com/undecuple/qwarks-awakening",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -7410,26 +7722,8 @@
   "reason": "dead link"
  },
  {
-  "title": "raclassic",
-  "url": "https://github.com/OpenRA/raclassic",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Rad Mobile launcher (rea-rad-mobile)",
-  "url": "https://github.com/akitaonrails/rea-rad-mobile",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
   "title": "Radikal Bikers (Gaelco3D)",
   "url": "https://github.com/baliebox4916/Gaelco3D",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Radix: Beyond the Void (Rad-X)",
-  "url": "https://github.com/jval1972/Rad-X",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -7458,88 +7752,10 @@
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "Rally 2 (Rally 2 Recomp Android)",
-  "url": "https://github.com/fractalstudio-sd/rally2-recomp-android",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Rampage: Total Destruction (RampageRE)",
-  "url": "https://github.com/jjmhalew/RampageRE",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Rampage: World Tour (Rampage Recompiled)",
-  "url": "https://github.com/sp00nznet/Rampage",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
   "title": "Ratatouille",
   "url": "https://github.com/ZounaDecomp/RatDecomp",
   "status": 404,
   "reason": "dead link"
- },
- {
-  "title": "Ratchet & Clank (rac-rs-multiplayer)",
-  "url": "https://github.com/adamlbunch/rac-rs-multiplayer",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Ratchet & Clank (Ratchet & Clank Recomp)",
-  "url": "https://github.com/MarcPique/Ratchet-and-Clank-Recomp",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Ratchet & Clank: Clone Home (rac-j2me-remastered)",
-  "url": "https://github.com/samioan/rac-j2me-remastered",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Ratchet & Clank: Up Your Arsenal (Ratchet & Clank: Up Your Arsenal PC remaster)",
-  "url": "https://github.com/sneid1/ratchet3-pc-remaster",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Ravenfield (RavenM)",
-  "url": "https://github.com/RavenfieldCommunity/RavenM",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Rayman 2: The Great Escape (Rayman 2: Recompiled)",
-  "url": "https://github.com/n64hub/rayman-2-recomp",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Rayman 2: The Great Escape (rayman2-dc-port)",
-  "url": "https://github.com/LoptrGit/rayman2-dc-port",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Rayman Origins (Rayman Origins PC Recomp)",
-  "url": "https://github.com/BelmanteGu/RaymanOriginsPCRecomp",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "RazeXR",
-  "url": "https://github.com/Team-Beef-Studios/RazeXR",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "RC Revenge Pro (RC Revenge Pro: Re-Amped)",
-  "url": "https://github.com/BTTFForever/rc-revenge-pro-re-amped",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
  },
  {
   "title": "Re-Volt (Free-Volt)",
@@ -7572,12 +7788,6 @@
   "reason": "awesome-game-remakes-only, <20 stars"
  },
  {
-  "title": "Resident Evil 6 (re6-recomp)",
-  "url": "https://github.com/MithrandirTheBrave/re6-recomp",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
   "title": "Resident Evil 7: Biohazard (Project Biohazard)",
   "url": "https://github.com/XHYN-PH/project-biohazard",
   "status": 200,
@@ -7590,16 +7800,16 @@
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "Resident Evil HD Remaster (RE1-Remake-Recomp)",
-  "url": "https://github.com/NightSightProductions/RE1-Remake-Recomp",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
   "title": "Resident Evil Outbreak (Biohazard Outbreak Mac)",
   "url": "https://github.com/HAB3X/OpenOutbreak",
   "status": 200,
   "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Resident Evil Outbreak (reo))",
+  "url": "https://github.com/Ninjacornix/reo",
+  "status": 200,
+  "reason": "unbaked-only, <10 stars, fork or not on GitHub"
  },
  {
   "title": "Retro-Arcade-Remakes",
@@ -7628,12 +7838,6 @@
  {
   "title": "Ridge Racer V (Kamata)",
   "url": "https://github.com/danisandoval/Kamata",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "River City Ransom (RCRness)",
-  "url": "https://github.com/NJH-1001/RCRness",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -7740,12 +7944,6 @@
   "reason": "awesome-game-remakes-only, <20 stars"
  },
  {
-  "title": "Shadow Fighter (RadiantFighter)",
-  "url": "https://github.com/sanviler/RadiantFighter",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
   "title": "Shadow the Hedgehog (NukkoroRecomp)",
   "url": "https://github.com/ZenKazeX/NukkoroRecomp",
   "status": 200,
@@ -7790,6 +7988,12 @@
  {
   "title": "Shining Force EXA (Project Geo-Fortress)",
   "url": "https://github.com/coasterpop/Project-GeoFortress",
+  "status": 200,
+  "reason": "quiver-only, <100 stars"
+ },
+ {
+  "title": "Shrek SuperSlam (CrumpetDash)",
+  "url": "https://github.com/BannedPenta01/Crumpetdash",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -7940,12 +8144,6 @@
  {
   "title": "Star Wars: Masters of Teräs Käsi (MastersOfTerasKasiRecomp)",
   "url": "https://github.com/TechnicallyComputers/MastersOfTerasKasiRecomp",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Star Wars: Racer Revenge (Racer Revenge PC)",
-  "url": "https://github.com/GTTeancum/RacerRevengePC",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -8268,12 +8466,6 @@
   "reason": "quiver-only, <100 stars"
  },
  {
-  "title": "The Legend of Zelda: Link's Awakening DX (linksawakening-portable)",
-  "url": "https://github.com/sp00nznet/linksawakening-portable",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
   "title": "The Legend of Zelda: Majora's Mask (2 Ship 2 Harkinian PAL)",
   "url": "https://github.com/alexbcz/2ship2harkinian-PAL",
   "status": 200,
@@ -8412,6 +8604,12 @@
   "reason": "quiver-only, <100 stars"
  },
  {
+  "title": "The Terminator: SkyNET (skynet-godot)",
+  "url": "https://github.com/nautilusbits/skynet-godot",
+  "status": 404,
+  "reason": "dead link"
+ },
+ {
   "title": "The Void (pc_decomp_void)",
   "url": "https://github.com/phys-winner/pc_decomp_void",
   "status": 200,
@@ -8462,12 +8660,6 @@
  {
   "title": "Tokyo Ghoul: JAIL (JAIL — Recompiled)",
   "url": "https://github.com/ch1ppyone/jail-recomp",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
- },
- {
-  "title": "Tom Clancy's Rainbow Six: Lockdown (Rainbow Six Lockdown Xbox2PC)",
-  "url": "https://github.com/DRPC87/R6Lockdown-Xbox2PC",
   "status": 200,
   "reason": "quiver-only, <100 stars"
  },
@@ -8758,12 +8950,6 @@
   "url": "https://sourceforge.net/projects/zedonline",
   "status": 200,
   "reason": "awesome-game-remakes-only, <20 stars"
- },
- {
-  "title": "Zoids Saga (Re: Zoids Saga)",
-  "url": "https://github.com/serivt/re-zoids-saga",
-  "status": 200,
-  "reason": "quiver-only, <100 stars"
  },
  {
   "title": "zorkClone",
