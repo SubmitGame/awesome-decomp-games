@@ -901,5 +901,15 @@
   "needs_assets": "byo",
   "ai_flag": true,
   "description": "Static recompilation of the original Xbox Steel Battalion to a native Windows exe. Pre-alpha: the first mission plays on a normal pad via Easy Pilot; the cockpit controller isn't supported yet. Needs your own copy."
+ },
+ {
+  "title": "GunValkyrie (IronWing)",
+  "url": "https://github.com/AsukaNeo/ironwing",
+  "platform": "Xbox",
+  "type": "recomp",
+  "source": "manual",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation of the original Xbox GunValkyrie to a native Windows exe: missions with full sound on Vulkan or Direct3D 11, up to 8x resolution, SMAA/FSR 1, and a modern control scheme. Beta (v0.9.0), occasional freezes; needs your own US copy."
  }
 ]
