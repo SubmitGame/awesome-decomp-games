@@ -859,6 +859,6 @@
   "type": "recomp",
   "needs_assets": "byo",
   "ai_flag": true,
-  "description": "Hybrid C11 decompilation and static recompilation of Project I.G.I. (US retail v1.0) for macOS, Linux, and Windows via SDL2/OpenGL. 5,724 recovered functions (1,665 active direct-native C11 hooks). Runtime adapted from HenryKun55/igi-recomp (MIT). AI-assisted; bring your own copy of the game."
+  "description": "Hybrid C11 decompilation and static recompilation of Project I.G.I. (US retail v1.0) for macOS, Linux, and Windows via SDL2/OpenGL. 5,724 recovered functions (1,665 active direct-native C11 hooks). AI-assisted; bring your own copy of the game."
  }
 ]
