@@ -860,13 +860,5 @@
   "needs_assets": "byo",
   "ai_flag": true,
   "description": "Native PC port built from the matching decompilation: every cup, challenge and truck plays start to finish. Bring your own disc."
- },
- {
-  "title": "Excite Truck",
-  "url": "https://github.com/ablindingnight/excite-truck",
-  "platform": "Wii",
-  "type": "decomp",
-  "ai_flag": true,
-  "description": "Matching decompilation of Excite Truck: every function and all data match the original."
  }
 ]
