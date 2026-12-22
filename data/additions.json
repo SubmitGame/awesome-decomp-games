@@ -851,5 +851,31 @@
   "needs_assets": "byo",
   "ai_flag": true,
   "description": "Partial Super Mario 64 port in vanilla Scratch blocks, with gameplay systems translated from the community SM64 source with AI help. Beta 0.1.0 has the intro, castle grounds, part of the castle and Bob-omb Battlefield (4 stars). Python scripts build a playable .sb3 from your own US ROM; run it in TurboWarp. There's no hosted build."
+ },
+ {
+  "title": "Super Mario 3D Land (sm3dl-switch)",
+  "url": "https://github.com/starboard-nx/sm3dl-switch",
+  "platform": "3DS",
+  "type": "recomp",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Native Nintendo Switch port built with the starboard-recomp static recompiler and the starboard-ctr runtime: 1080p60 docked, 720p60 handheld, 16:9 widescreen, in-game settings and updater. A desktop setup tool builds the SD folder from your own decrypted dump; runs from the Homebrew Menu on a modded Switch."
+ },
+ {
+  "title": "The Legend of Zelda: A Link Between Worlds (albw-switch)",
+  "url": "https://github.com/starboard-nx/albw-switch",
+  "platform": "3DS",
+  "type": "recomp",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Native Nintendo Switch port built with the starboard-recomp static recompiler and the starboard-ctr runtime: 1080p60 docked, 720p60 handheld with dynamic resolution, 16:9 widescreen, single-screen HUD with a live full map. A desktop setup tool builds the SD folder from your own decrypted dump; runs from the Homebrew Menu on a modded Switch."
+ },
+ {
+  "title": "starboard-recomp",
+  "url": "https://github.com/starboard-nx/starboard-recomp",
+  "platform": "3DS",
+  "type": "tool",
+  "ai_flag": true,
+  "description": "Static recompiler in Rust that translates 3DS ARM32 code straight to AArch64 for native Nintendo Switch ports, with the starboard-ctr runtime (3DS system layer and PICA200-to-deko3d renderer). Used by sm3dl-switch and albw-switch."
  }
 ]
