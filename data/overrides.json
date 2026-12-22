@@ -79,6 +79,9 @@
   "https://github.com/ares-emulator/ares"
  ],
  "set": {
+  "https://github.com/BytesNRust/spirited-drive": {
+   "title": "The Need for Speed: Special Edition (Spirited Drive)"
+  },
   "https://github.com/Warzone2100/warzone2100": {
    "type": "source-port"
   },
