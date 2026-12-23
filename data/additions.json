@@ -851,5 +851,23 @@
   "needs_assets": "byo",
   "ai_flag": true,
   "description": "Partial Super Mario 64 port in vanilla Scratch blocks, with gameplay systems translated from the community SM64 source with AI help. Beta 0.1.0 has the intro, castle grounds, part of the castle and Bob-omb Battlefield (4 stars). Python scripts build a playable .sb3 from your own US ROM; run it in TurboWarp. There's no hosted build."
+ },
+ {
+  "title": "Centurion: Defender of Rome",
+  "url": "https://github.com/Lobisomen/centurion-recomp",
+  "platform": "DOS",
+  "type": "port",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Native Windows port of the 1990 strategy game, based on a byte-matching decompilation and converted to modern C with SDL3. Alpha. Needs your own copy of the DOS version (1.00B). AI-assisted."
+ },
+ {
+  "title": "Centurion: Defender of Rome",
+  "url": "https://github.com/Lobisomen/centurion-decomp",
+  "platform": "DOS",
+  "type": "decomp",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Complete matching decompilation in C and assembly: all 518 functions, including the sound drivers. The unpacked program and its overlay file match the original byte for byte. Finished and archived. Building it needs your own copy of the game (1.00B) and the original DOS tools. AI-assisted."
  }
 ]
