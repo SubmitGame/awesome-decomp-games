@@ -914,5 +914,14 @@
   "needs_assets": "byo",
   "ai_flag": true,
   "description": "Static recompilation (ReXGlue) of the 2008 Xbox 360 game on the Any360 runtime, with a Vulkan renderer. Beta; Windows and Linux builds; needs your own copy of the game. AI-assisted (per the README)."
+ },
+ {
+  "title": "The Simpsons Game (TheSimpsonsGameRewrite)",
+  "url": "https://github.com/GaetanVigner/TheSimpsonsGameRewrite",
+  "platform": "Xbox 360",
+  "type": "recomp",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation (ReXGlue) of the 2007 Xbox 360 game on the Any360 runtime, with a Vulkan renderer. Beta; Windows and Linux builds; needs your own copy of the game. Follows YesterMester/TheSimpsonsGameRecomp. AI-assisted (per the README)."
  }
 ]
