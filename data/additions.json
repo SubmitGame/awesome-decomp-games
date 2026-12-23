@@ -1,4 +1,18 @@
 [
+  {
+  "title": "Jet Set Radio Retuned",
+  "url": "https://github.com/8bitplusUK/JetSetRadio-Retuned",
+  "platform": "PC",
+  "type": "port",
+  "description": "Jet Set Radio Retuned Dreamcast to Windows Port "
+}
+{
+  "title": "Outtrigger recompiled for Windows with Online Play",
+  "url": "https://github.com/8bitplusUK/outtrigger-recomp",
+  "platform": "PC",
+  "type": "port",
+  "description": "Sega Dreamcast Outtrigger for Windows with online play "
+}
  {
   "title": "Halo: Combat Evolved Mobile (HCEMobile)",
   "url": "https://hcemobile.com/",
