@@ -851,5 +851,61 @@
   "needs_assets": "byo",
   "ai_flag": true,
   "description": "Partial Super Mario 64 port in vanilla Scratch blocks, with gameplay systems translated from the community SM64 source with AI help. Beta 0.1.0 has the intro, castle grounds, part of the castle and Bob-omb Battlefield (4 stars). Python scripts build a playable .sb3 from your own US ROM; run it in TurboWarp. There's no hosted build."
+ },
+ {
+  "title": "R: Racing Evolution",
+  "url": "https://github.com/PipeKnight/r-racing-evolution",
+  "platform": "PS2",
+  "type": "recomp",
+  "description": "AI-assisted launcher and patches for R: Racing Evolution. Builds a runner locally from the player's own PS2 disc image using ps2-native-recomp."
+ },
+ {
+  "title": "Sega Rally 2006",
+  "url": "https://github.com/PipeKnight/sega-rally-2006",
+  "platform": "PS2",
+  "type": "recomp",
+  "description": "AI-assisted launcher and patches for Sega Rally 2006. Builds a runner locally from the player's own PS2 disc image using ps2-native-recomp."
+ },
+ {
+  "title": "TOCA Race Driver 2",
+  "url": "https://github.com/PipeKnight/toca-race-driver-2",
+  "platform": "PS2",
+  "type": "recomp",
+  "description": "AI-assisted launcher and patches for TOCA Race Driver 2. Builds a runner locally from the player's own PS2 disc image using ps2-native-recomp."
+ },
+ {
+  "title": "Tokyo Xtreme Racer 3",
+  "url": "https://github.com/PipeKnight/tokyo-xtreme-racer-3",
+  "platform": "PS2",
+  "type": "recomp",
+  "description": "AI-assisted launcher and patches for Tokyo Xtreme Racer 3. Builds a runner locally from the player's own PS2 disc image using ps2-native-recomp."
+ },
+ {
+  "title": "Tokyo Xtreme Racer Drift",
+  "url": "https://github.com/PipeKnight/tokyo-xtreme-racer-drift",
+  "platform": "PS2",
+  "type": "recomp",
+  "description": "AI-assisted launcher and patches for Tokyo Xtreme Racer Drift. Builds a runner locally from the player's own PS2 disc image using ps2-native-recomp."
+ },
+ {
+  "title": "Tokyo Xtreme Racer Drift 2",
+  "url": "https://github.com/PipeKnight/tokyo-xtreme-racer-drift-2",
+  "platform": "PS2",
+  "type": "recomp",
+  "description": "AI-assisted launcher and patches for Tokyo Xtreme Racer Drift 2. Builds a runner locally from the player's own PS2 disc image using ps2-native-recomp."
+ },
+ {
+  "title": "Tokyo Xtreme Racer Zero",
+  "url": "https://github.com/PipeKnight/tokyo-xtreme-racer-zero",
+  "platform": "PS2",
+  "type": "recomp",
+  "description": "AI-assisted launcher and patches for Tokyo Xtreme Racer Zero. Builds a runner locally from the player's own PS2 disc image using ps2-native-recomp."
+ },
+ {
+  "title": "WRC: Rally Evolved",
+  "url": "https://github.com/PipeKnight/wrc-rally-evolved",
+  "platform": "PS2",
+  "type": "recomp",
+  "description": "AI-assisted launcher and patches for WRC: Rally Evolved. Builds a runner locally from the player's own PS2 disc image using ps2-native-recomp."
  }
 ]
