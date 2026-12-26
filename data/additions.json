@@ -851,5 +851,14 @@
   "needs_assets": "byo",
   "ai_flag": true,
   "description": "Partial Super Mario 64 port in vanilla Scratch blocks, with gameplay systems translated from the community SM64 source with AI help. Beta 0.1.0 has the intro, castle grounds, part of the castle and Bob-omb Battlefield (4 stars). Python scripts build a playable .sb3 from your own US ROM; run it in TurboWarp. There's no hosted build."
+ },
+ {
+  "title": "Metroid Prime 4: Beyond (lamorn-archive)",
+  "url": "https://github.com/Furion-93/lamorn-archive",
+  "platform": "Switch",
+  "type": "decomp",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Decompilation of the Switch 1 version in C++: every function has source or is an exact duplicate of one that has, about 28% of the code matches byte for byte so far. The same source builds a native PC port for Windows and Linux (test version, not fully played through) with its own launcher, 4K, ultrawide, mouse and keyboard and a randomizer. Needs your own dump of the game. AI-assisted."
  }
 ]
