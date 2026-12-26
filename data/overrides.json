@@ -306,6 +306,9 @@
   },
   "https://www.netquake.io": {
    "needs_assets": "demo"
+  },
+  "https://github.com/orangedude27/excite-truck": {
+   "platform": "Wii"
   }
  },
  "browser_verified": {
