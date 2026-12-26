@@ -851,5 +851,14 @@
   "needs_assets": "byo",
   "ai_flag": true,
   "description": "Partial Super Mario 64 port in vanilla Scratch blocks, with gameplay systems translated from the community SM64 source with AI help. Beta 0.1.0 has the intro, castle grounds, part of the castle and Bob-omb Battlefield (4 stars). Python scripts build a playable .sb3 from your own US ROM; run it in TurboWarp. There's no hosted build."
+ },
+ {
+  "title": "Devil Kings (devil-kings-decomp)",
+  "url": "https://github.com/no-thanks-bro/devil-kings-decomp",
+  "platform": "PS2",
+  "type": "decomp",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Complete matching decompilation of the USA PS2 release (the western Sengoku Basara): all 5,507 game functions are C and C++. 78 of the 81 code files are byte-identical; the other three differ in the place of one relocation entry. Decompiled by Claude. Needs your own disc image."
  }
 ]
