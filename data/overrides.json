@@ -306,6 +306,9 @@
   },
   "https://www.netquake.io": {
    "needs_assets": "demo"
+  },
+  "https://github.com/rustygraham/brainage-decomp-multiplayer": {
+   "multiplayer": true
   }
  },
  "browser_verified": {
