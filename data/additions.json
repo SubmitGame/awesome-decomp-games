@@ -851,5 +851,14 @@
   "needs_assets": "byo",
   "ai_flag": true,
   "description": "Partial Super Mario 64 port in vanilla Scratch blocks, with gameplay systems translated from the community SM64 source with AI help. Beta 0.1.0 has the intro, castle grounds, part of the castle and Bob-omb Battlefield (4 stars). Python scripts build a playable .sb3 from your own US ROM; run it in TurboWarp. There's no hosted build."
+ },
+ {
+  "title": "Paper Mario: Color Splash (Paint Splash)",
+  "url": "https://github.com/SomeComputerGuy/paintsplash",
+  "platform": "Wii U",
+  "type": "recomp",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Native port of Paper Mario: Color Splash (Wii U) by static recompilation for Android, Windows, Linux and Mac, with one screen or two. Beta. Bring your own copy: the game is recompiled on your device and no game files are included."
  }
 ]
