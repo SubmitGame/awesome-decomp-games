@@ -859,6 +859,6 @@
   "type": "decomp",
   "needs_assets": "byo",
   "ai_flag": true,
-  "description": "Decompilation of the Switch 1 version in C++: every function has source or is an exact duplicate of one that has, about 28% of the code matches byte for byte so far. The same source builds a native PC port for Windows and Linux (test version, not fully played through) with its own launcher, 4K, ultrawide, mouse and keyboard and a randomizer. Needs your own dump of the game. AI-assisted."
+  "description": "Decompilation of the Switch 1 version in C++, about 38% of the code matches byte for byte so far. The same source builds a native PC port for Windows and Linux with its own launcher: 4K, 120+ FPS, ultrawide, mouse and keyboard, randomizer and boss rush. Test version, not fully played through. Needs your own dump. AI-assisted."
  }
 ]
