@@ -851,5 +851,77 @@
   "needs_assets": "byo",
   "ai_flag": true,
   "description": "Partial Super Mario 64 port in vanilla Scratch blocks, with gameplay systems translated from the community SM64 source with AI help. Beta 0.1.0 has the intro, castle grounds, part of the castle and Bob-omb Battlefield (4 stars). Python scripts build a playable .sb3 from your own US ROM; run it in TurboWarp. There's no hosted build."
+ },
+ {
+  "title": "Burnout Paradise: The Ultimate Box (BurnoutParadiseRewrite)",
+  "url": "https://github.com/GaetanVigner/BurnoutParadiseRewrite",
+  "platform": "Xbox 360",
+  "type": "recomp",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation (ReXGlue) of the 2009 Xbox 360 game on the Any360 runtime, with a Vulkan renderer. Alpha; Windows and Linux builds; needs your own copy of the game. AI-assisted (per the README)."
+ },
+ {
+  "title": "Call of Duty: Black Ops (CoDBoRewrite)",
+  "url": "https://github.com/GaetanVigner/CoDBoRewrite",
+  "platform": "Xbox 360",
+  "type": "recomp",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation (ReXGlue) of the 2010 Xbox 360 game on the Any360 runtime, with a Vulkan renderer. Beta; Windows and Linux builds; needs your own copy of the game. AI-assisted (per the README)."
+ },
+ {
+  "title": "Crackdown (CrackdownRewrite)",
+  "url": "https://github.com/GaetanVigner/CrackdownRewrite",
+  "platform": "Xbox 360",
+  "type": "recomp",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation (ReXGlue) of the 2007 Xbox 360 game on the Any360 runtime, with a Vulkan renderer. Beta; Windows and Linux builds; needs your own copy of the game. Follows saulob/crackdown-xbox360-recompiled. AI-assisted (per the README)."
+ },
+ {
+  "title": "Mirror's Edge (MirrorsEdgeRewrite)",
+  "url": "https://github.com/GaetanVigner/MirrorsEdgeRewrite",
+  "platform": "Xbox 360",
+  "type": "recomp",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation (ReXGlue) of the 2008 Xbox 360 game on the Any360 runtime, with a Vulkan renderer. Beta; Windows and Linux builds; needs your own copy of the game. AI-assisted (per the README)."
+ },
+ {
+  "title": "Split/Second (SplitSecondRewrite)",
+  "url": "https://github.com/GaetanVigner/SplitSecondRewrite",
+  "platform": "Xbox 360",
+  "type": "recomp",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation (ReXGlue) of the 2010 Xbox 360 game on the Any360 runtime, with a Vulkan renderer. Beta; Windows and Linux builds; needs your own copy of the game. AI-assisted (per the README)."
+ },
+ {
+  "title": "Test Drive Unlimited (TDURewrite)",
+  "url": "https://github.com/GaetanVigner/TDURewrite",
+  "platform": "Xbox 360",
+  "type": "recomp",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation (ReXGlue) of the 2006 Xbox 360 game on the Any360 runtime, with a Vulkan renderer. Beta; Windows and Linux builds; needs your own copy of the game. AI-assisted (per the README)."
+ },
+ {
+  "title": "WWE SmackDown vs. Raw 2009 (SvR2009Rewrite)",
+  "url": "https://github.com/GaetanVigner/SvR2009Rewrite",
+  "platform": "Xbox 360",
+  "type": "recomp",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation (ReXGlue) of the 2008 Xbox 360 game on the Any360 runtime, with a Vulkan renderer. Beta; Windows and Linux builds; needs your own copy of the game. AI-assisted (per the README)."
+ },
+ {
+  "title": "The Simpsons Game (TheSimpsonsGameRewrite)",
+  "url": "https://github.com/GaetanVigner/TheSimpsonsGameRewrite",
+  "platform": "Xbox 360",
+  "type": "recomp",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation (ReXGlue) of the 2007 Xbox 360 game on the Any360 runtime, with a Vulkan renderer. Beta; Windows and Linux builds; needs your own copy of the game. Follows YesterMester/TheSimpsonsGameRecomp. AI-assisted (per the README)."
  }
 ]
