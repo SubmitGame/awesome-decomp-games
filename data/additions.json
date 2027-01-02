@@ -851,5 +851,15 @@
   "needs_assets": "byo",
   "ai_flag": true,
   "description": "Partial Super Mario 64 port in vanilla Scratch blocks, with gameplay systems translated from the community SM64 source with AI help. Beta 0.1.0 has the intro, castle grounds, part of the castle and Bob-omb Battlefield (4 stars). Python scripts build a playable .sb3 from your own US ROM; run it in TurboWarp. There's no hosted build."
+ },
+ {
+  "title": "Brain Age Multiplayer",
+  "url": "https://github.com/rustygraham/brainage-decomp-multiplayer",
+  "play_url": "https://brainage.grahamrust.me/",
+  "platform": "DS",
+  "type": "browser",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Full Brain Age (USA Rev 1) Nintendo DS game compiled from a 100% bit-for-bit matching ARM9 + ARM7 decompilation to WebAssembly for desktop and mobile browsers, with 3D Dr. Kawashima, audio, handwriting recognition, and 2–16 player online Calculation Battle. Bring your own ROM."
  }
 ]

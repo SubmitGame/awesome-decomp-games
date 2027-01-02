@@ -1187,5 +1187,12 @@
    276
   ],
   "screenshot_score": 2
+ },
+ "https://github.com/rustygraham/brainage-decomp-multiplayer": {
+  "screenshot": "screenshots/rustygraham-brainage-decomp-multiplayer.jpg",
+  "screenshot_size": [
+   1280,
+   722
+  ]
  }
 }
