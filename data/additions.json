@@ -851,5 +851,14 @@
   "needs_assets": "byo",
   "ai_flag": true,
   "description": "Partial Super Mario 64 port in vanilla Scratch blocks, with gameplay systems translated from the community SM64 source with AI help. Beta 0.1.0 has the intro, castle grounds, part of the castle and Bob-omb Battlefield (4 stars). Python scripts build a playable .sb3 from your own US ROM; run it in TurboWarp. There's no hosted build."
+ },
+ {
+  "title": "Yoshi's Crafted World (CraftedRecomp)",
+  "url": "https://github.com/kirianL/CraftedRecomp",
+  "platform": "Switch",
+  "type": "recomp",
+  "needs_assets": "byo",
+  "description": "Native Windows x86-64 static recompilation of Yoshi's Crafted World (Nintendo Switch). Vulkan 1.3, AMD FSR 1/3.1 and optional DLSS. MIT license. Requires your own legally dumped copy and keys. Latest release v0.1.3."
  }
-]
+
+
