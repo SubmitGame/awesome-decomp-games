@@ -851,5 +851,95 @@
   "needs_assets": "byo",
   "ai_flag": true,
   "description": "Partial Super Mario 64 port in vanilla Scratch blocks, with gameplay systems translated from the community SM64 source with AI help. Beta 0.1.0 has the intro, castle grounds, part of the castle and Bob-omb Battlefield (4 stars). Python scripts build a playable .sb3 from your own US ROM; run it in TurboWarp. There's no hosted build."
+ },
+ {
+  "title": "Deathrow (Exonerated)",
+  "url": "https://github.com/AsukaNeo/Exonerated",
+  "platform": "Xbox",
+  "type": "recomp",
+  "source": "manual",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation of the original Xbox Deathrow to a native Windows exe. Full matches at 30 or 60 fps, Vulkan or Direct3D 11, widescreen, frame generation, SMAA/FSR 1, RetroArch shaders. Needs your own US copy, no game data included."
+ },
+ {
+  "title": "BMX XXX (BMX After Dark)",
+  "url": "https://github.com/AsukaNeo/bmx-after-dark",
+  "platform": "Xbox",
+  "type": "recomp",
+  "source": "manual",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation of the original Xbox BMX XXX to a native Windows exe: all eight levels at 60 fps, widescreen, Vulkan or Direct3D 11, HD texture packs, and importable Aggressive Inline / Dave Mirra 2 levels. Needs your own US copy."
+ },
+ {
+  "title": "Sega GT Online (AgesGT Offline)",
+  "url": "https://github.com/AsukaNeo/agesgt-offline",
+  "platform": "Xbox",
+  "type": "recomp",
+  "source": "manual",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation of the original Xbox Sega GT Online to a native Windows exe: races and career at 60 fps, widescreen up to 21:9, up to 8x resolution, frame generation. Offline modes only. Needs your own US copy."
+ },
+ {
+  "title": "Dave Mirra Freestyle BMX 2 (Famous Biker 2)",
+  "url": "https://github.com/AsukaNeo/famous-biker-2",
+  "platform": "Xbox",
+  "type": "recomp",
+  "source": "manual",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation of the original Xbox Dave Mirra Freestyle BMX 2 to a native Windows exe: ProQuest, Session and Free Ride at 60 fps, high resolutions, HD texture packs. Needs your own US copy."
+ },
+ {
+  "title": "Steel Battalion (Titanium Legion)",
+  "url": "https://github.com/AsukaNeo/titanium-legion",
+  "platform": "Xbox",
+  "type": "recomp",
+  "source": "manual",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation of the original Xbox Steel Battalion to a native Windows exe. Beta: the first mission plays through on a normal pad; support for the original cockpit controller is experimental. Needs your own copy."
+ },
+ {
+  "title": "GunValkyrie (IronWing)",
+  "url": "https://github.com/AsukaNeo/ironwing",
+  "platform": "Xbox",
+  "type": "recomp",
+  "source": "manual",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation of the original Xbox GunValkyrie to a native Windows exe: missions with full sound at up to 60 fps on Vulkan or Direct3D 11, up to 8x resolution, SMAA/FSR 1, and a modern control scheme. Needs your own US copy."
+ },
+ {
+  "title": "Unreal Championship (Gunfight Championship)",
+  "url": "https://github.com/AsukaNeo/gunfight-championship",
+  "platform": "Xbox",
+  "type": "recomp",
+  "source": "manual",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation of the original Xbox Unreal Championship to a native Windows exe: the ladders, Survival and every mode against bots at 60 fps, with modern or original controls. Needs your own US copy."
+ },
+ {
+  "title": "Murakumo: Renegade Mech Pursuit (Kusanagi)",
+  "url": "https://github.com/AsukaNeo/kusanagi",
+  "platform": "Xbox",
+  "type": "recomp",
+  "source": "manual",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation of the original Xbox Murakumo to a native Windows exe: menus and missions at 30 fps with full sound, higher resolutions, frame generation. Not played through to the end yet. Needs your own US copy."
+ },
+ {
+  "title": "SSX 3 (Open Mountains 3)",
+  "url": "https://github.com/AsukaNeo/open-mountains-3",
+  "platform": "Xbox",
+  "type": "recomp",
+  "source": "manual",
+  "needs_assets": "byo",
+  "ai_flag": true,
+  "description": "Static recompilation of the original Xbox SSX 3 to a native Windows exe at 60 fps, widescreen, up to 8x resolution, with courses importable from your own SSX Tricky and SSX On Tour. Needs your own US copies."
  }
 ]
