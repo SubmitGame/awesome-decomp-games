@@ -851,5 +851,33 @@
   "needs_assets": "byo",
   "ai_flag": true,
   "description": "Partial Super Mario 64 port in vanilla Scratch blocks, with gameplay systems translated from the community SM64 source with AI help. Beta 0.1.0 has the intro, castle grounds, part of the castle and Bob-omb Battlefield (4 stars). Python scripts build a playable .sb3 from your own US ROM; run it in TurboWarp. There's no hosted build."
+ },
+ {
+  "title": "OutRun 2006: Coast 2 Coast (Android / outrun2-decomp)",
+  "url": "https://github.com/dmillerzx/outrun2-decomp",
+  "platform": "PC",
+  "type": "decomp",
+  "description": "Community ARM64 Android handheld fork (SDL2 + Vulkan, 1080p 60 FPS, in-app HD packs, Edit Controls & per-pad profiles, moveable touch controls). Requires your own Steam PC files."
+ },
+ {
+  "title": "Diddy Kong Racing Recompiled (DKR-R Android Fork)",
+  "url": "https://github.com/dmillerzx/DKR-R",
+  "platform": "N64",
+  "type": "recomp",
+  "description": "Community ARM64 Android handheld fork (RT64 Vulkan mobile TBDR tuning, Adreno 650/8xx crash guards, 16:9 widescreen, Track Lab, 8-player online). Requires your own ROM."
+ },
+ {
+  "title": "Banjo-Kazooie Recompiled (BanjoRecomp Android Fork)",
+  "url": "https://github.com/dmillerzx/BanjoRecomp-Android",
+  "platform": "N64",
+  "type": "recomp",
+  "description": "Community ARM64 Android handheld fork (Adreno 650 crash guards, built-in Turnip driver loader, VibratorManager rumble fallback, dual-trigger crouch). Requires your own USA v1.0 ROM."
+ },
+ {
+  "title": "SSX 3 (SSX3RecompAndroid Handheld Fork)",
+  "url": "https://github.com/dmillerzx/SSX3RecompAndroid",
+  "platform": "Xbox",
+  "type": "recomp",
+  "description": "Community ARM64 Android handheld fork of SSX3RecompAndroid (Vulkan 1.1 AHardwareBuffer zero-copy, 48 kHz AAudio servo, Auto/On/Off touch overlay). Requires your own PAL ISO/XISO."
  }
 ]
